@@ -1,0 +1,33 @@
+<!DOCTYPE html><html lang="ko"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>엠더마젯 릴스 | 원장님편 · 고객편</title>
+<meta name="description" content="바늘 없이 입술이 촉촉? 엠더마젯 나레이션·효과음 릴스 (원장님편 34초 · 고객편 25초)">
+<meta property="og:type" content="video.other">
+<meta property="og:title" content="▶ 엠더마젯 릴스 (원장님편 34초)">
+<meta property="og:description" content="바늘 없이 입술이 촉촉? 공기압 앰플 분사 엠더마젯 · 소리 켜고 보세요">
+<meta property="og:image" content="https://seyoungguk-jpg.github.io/mdermajet-seminar/images/og_reels2.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:url" content="https://seyoungguk-jpg.github.io/mdermajet-seminar/reel">
+<meta property="og:video" content="https://seyoungguk-jpg.github.io/mdermajet-seminar/video/mdermajet_owner.mp4"><meta property="og:video:type" content="video/mp4"><meta property="og:video:width" content="1080"><meta property="og:video:height" content="1920">
+<meta name="robots" content="noindex"><link rel="icon" href="data:,">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<style>*{box-sizing:border-box;margin:0;padding:0}html,body{background:#000;color:#f4f0e8;font-family:Pretendard,sans-serif;min-height:100%}
+.w{max-width:480px;margin:0 auto;padding:0 0 86px}
+.tabs{display:flex;gap:6px;padding:10px 12px}.tabs button{flex:1;padding:10px 4px;border-radius:999px;border:1px solid rgba(255,178,122,.4);background:none;color:#ffb27a;font:700 13px Pretendard,sans-serif}.tabs button.on{background:#ff8a3d;color:#24130a;border-color:#ff8a3d}
+.vw{position:relative}video{width:100%;max-height:calc(100vh - 250px);aspect-ratio:9/16;display:block;background:#000;object-fit:contain}
+.snd{position:absolute;left:50%;bottom:70px;transform:translateX(-50%);padding:12px 22px;border-radius:999px;border:0;background:rgba(255,255,255,.95);color:#111;font:800 15px Pretendard,sans-serif;box-shadow:0 6px 24px rgba(0,0,0,.4)}
+.bar{padding:14px 16px 0;display:grid;gap:8px}.bar h1{font-size:17px;font-weight:800}.bar p{font-size:13px;color:#a9a199}
+.btns{display:flex;gap:8px;margin-top:6px}.btns a{flex:1;text-align:center;padding:13px 6px;border-radius:10px;font-weight:700;font-size:14px;text-decoration:none}
+.dl{background:linear-gradient(180deg,#ffb36b,#ff8a3d 55%,#ee6a1f);color:#24130a}.op{border:1px solid rgba(255,178,122,.55);color:#ffb27a}</style></head>
+<body><div class="w">
+<div class="tabs"><button data-k="owner">원장님편 34초</button><button data-k="customer">고객편 25초</button><button data-k="anatomy1">해부 1편</button></div>
+<div class="vw"><video id="v" autoplay muted playsinline webkit-playsinline controls preload="auto"></video><button class="snd" id="snd">소리 켜고 보기</button></div>
+<div class="bar"><h1 id="t"></h1><p id="d"></p>
+<div class="btns"><a class="dl" id="dl">영상 다운로드</a><a class="op" href="./">소재·랜딩 전체 보기</a></div></div>
+</div><script>
+var V={owner:{t:'원장님편 · 34초 (구매 유도)',d:'나레이션·효과음·BGM 포함. 세미나 신청 CTA로 끝나요.',f:'엠더마젯_원장님편_릴스.mp4',p:'video/poster_owner.jpg'},customer:{t:'고객편 · 25초 (예약 유도)',d:'나레이션·효과음·BGM 포함. 어썸웰스파 신사본점 예약 CTA로 끝나요.',f:'엠더마젯_고객편_릴스.mp4',p:'video/poster_customer.jpg'},anatomy1:{t:'해부 1편 · 46초 (이전 버전)',d:'소리 없이 자막만 있는 이전 버전이에요.',f:'엠더마젯_해부1편_릴스.mp4',p:'video/poster1.jpg'}};
+var v=document.getElementById('v'),snd=document.getElementById('snd');
+function show(k){var o=V[k]||V['owner'];document.querySelectorAll('.tabs button').forEach(function(b){b.className=b.dataset.k===k?'on':''});v.poster=o.p;v.src='video/mdermajet_'+k+'.mp4';v.loop=true;document.getElementById('t').textContent='엠더마젯 '+o.t;document.getElementById('d').textContent=o.d;var a=document.getElementById('dl');a.href=v.src;a.setAttribute('download',o.f);snd.style.display=k==='anatomy1'?'none':(v.muted?'block':'none');var p=v.play();if(p&&p.catch)p.catch(function(){});}
+document.querySelectorAll('.tabs button').forEach(function(b){b.onclick=function(){show(b.dataset.k)}});
+snd.onclick=function(){v.muted=false;v.currentTime=0;v.play();snd.style.display='none'};
+v.addEventListener('volumechange',function(){if(!v.muted)snd.style.display='none'});
+var q=new URLSearchParams(location.search).get('v');show(V[q]?q:'owner');
+</script></body></html>
