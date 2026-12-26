@@ -6,7 +6,7 @@
 <meta property="og:description" content="바늘 없이 입술이 촉촉? 공기압 앰플 분사 엠더마젯 · 소리 켜고 보세요">
 <meta property="og:image" content="https://seyoungguk-jpg.github.io/mdermajet-seminar/images/og_reels2.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta property="og:url" content="https://seyoungguk-jpg.github.io/mdermajet-seminar/reel-customer">
-<meta property="og:video" content="https://seyoungguk-jpg.github.io/mdermajet-seminar/video/mdermajet_customer.mp4"><meta property="og:video:type" content="video/mp4"><meta property="og:video:width" content="1080"><meta property="og:video:height" content="1920">
+<meta property="og:video" content="https://github.com/seyoungguk-jpg/mdermajet-seminar/releases/download/media-v1/mdermajet_customer.mp4"><meta property="og:video:type" content="video/mp4"><meta property="og:video:width" content="1080"><meta property="og:video:height" content="1920">
 <meta name="robots" content="noindex"><link rel="icon" href="data:,">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
 <style>*{box-sizing:border-box;margin:0;padding:0}html,body{background:#000;color:#f4f0e8;font-family:Pretendard,sans-serif;min-height:100%}
@@ -25,7 +25,7 @@
 </div><script>
 var V={owner:{t:'원장님편 · 34초 (구매 유도)',d:'나레이션·효과음·BGM 포함. 세미나 신청 CTA로 끝나요.',f:'엠더마젯_원장님편_릴스.mp4',p:'video/poster_owner.jpg'},customer:{t:'고객편 · 25초 (예약 유도)',d:'나레이션·효과음·BGM 포함. 어썸웰스파 신사본점 예약 CTA로 끝나요.',f:'엠더마젯_고객편_릴스.mp4',p:'video/poster_customer.jpg'},anatomy1:{t:'해부 1편 · 46초 (이전 버전)',d:'소리 없이 자막만 있는 이전 버전이에요.',f:'엠더마젯_해부1편_릴스.mp4',p:'video/poster1.jpg'}};
 var v=document.getElementById('v'),snd=document.getElementById('snd');
-function show(k){var o=V[k]||V['customer'];document.querySelectorAll('.tabs button').forEach(function(b){b.className=b.dataset.k===k?'on':''});v.poster=o.p;v.src='video/mdermajet_'+k+'.mp4';v.loop=true;document.getElementById('t').textContent='엠더마젯 '+o.t;document.getElementById('d').textContent=o.d;var a=document.getElementById('dl');a.href=v.src;a.setAttribute('download',o.f);snd.style.display=k==='anatomy1'?'none':(v.muted?'block':'none');var p=v.play();if(p&&p.catch)p.catch(function(){});}
+function show(k){var o=V[k]||V['customer'];document.querySelectorAll('.tabs button').forEach(function(b){b.className=b.dataset.k===k?'on':''});v.poster=o.p;v.src='https://github.com/seyoungguk-jpg/mdermajet-seminar/releases/download/media-v1/mdermajet_'+k+'.mp4';v.loop=true;document.getElementById('t').textContent='엠더마젯 '+o.t;document.getElementById('d').textContent=o.d;var a=document.getElementById('dl');a.href=v.src;a.setAttribute('download',o.f);snd.style.display=k==='anatomy1'?'none':(v.muted?'block':'none');var p=v.play();if(p&&p.catch)p.catch(function(){});}
 document.querySelectorAll('.tabs button').forEach(function(b){b.onclick=function(){show(b.dataset.k)}});
 snd.onclick=function(){v.muted=false;v.currentTime=0;v.play();snd.style.display='none'};
 v.addEventListener('volumechange',function(){if(!v.muted)snd.style.display='none'});
